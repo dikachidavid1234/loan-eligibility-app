@@ -30,7 +30,7 @@ venv\Scripts\activate
 pip install -r requirements.txt
 streamlit run app.py
 ```
-The frontend reads the API address from `frontend/.env` (`API_URL=http://127.0.0.1:8000`).
+The frontend reads the API address from `frontend/.env` (`https://loan-eligibility-app265.streamlit.app/`).
 
 ## Put it online
 1. **Push this folder to GitHub.** (`.env` is ignored on purpose.)
